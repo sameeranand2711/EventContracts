@@ -1,6 +1,6 @@
 # EventContracts
 
-EventContracts is a small .NET 8 library for transport-independent integration-event envelopes. V1 provides strongly typed event, correlation, and causation identifiers together with schema, tenant, trace, naming, and occurrence-time metadata. It does not depend on a broker, serializer, database, dependency-injection framework, or application domain.
+EventContracts is a small .NET 10 library for transport-independent integration-event envelopes. V1 provides strongly typed event, correlation, and causation identifiers together with schema, tenant, trace, naming, and occurrence-time metadata. It does not depend on a broker, serializer, database, dependency-injection framework, or application domain.
 
 ## Create an envelope
 
